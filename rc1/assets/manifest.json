@@ -1,0 +1,191 @@
+{
+  "inicio": {
+    "source": "En blanco 4.pdf",
+    "page": 1,
+    "xref": 7,
+    "width": 1672,
+    "height": 941,
+    "bytes": 422012,
+    "sha256_original": "a14a6d91340edcaaa8356e3c2599a0f3cfdd37f065b678ca8a7dbaed5d6780ae"
+  },
+  "personaje": {
+    "source": "En blanco 4.pdf",
+    "page": 1,
+    "xref": 8,
+    "width": 1672,
+    "height": 941,
+    "bytes": 354008,
+    "sha256_original": "6d8eaa4a5455e4a54960498c10b3a295110a6d0d5dc01e59444614e778bc8888"
+  },
+  "mapa": {
+    "source": "En blanco 4.pdf",
+    "page": 2,
+    "xref": 14,
+    "width": 1264,
+    "height": 843,
+    "bytes": 291850,
+    "sha256_original": "0140e5c297fc4e9a93f88fad081db19578d0c27c68946c7df3509a95d19d0b68"
+  },
+  "threnor": {
+    "source": "En blanco 4.pdf",
+    "page": 3,
+    "xref": 18,
+    "width": 1672,
+    "height": 941,
+    "bytes": 504728,
+    "sha256_original": "27eac24e45853bba15fa5026138a159043cb1d1f0f58b248003d3a7399310cfe"
+  },
+  "vehriden": {
+    "source": "En blanco 4.pdf",
+    "page": 3,
+    "xref": 19,
+    "width": 1672,
+    "height": 941,
+    "bytes": 398382,
+    "sha256_original": "76c13ccf5a74aa056ed66ceee048a0442a2e8d90f12acf99336f469cb93521a7"
+  },
+  "yggroth": {
+    "source": "En blanco 4.pdf",
+    "page": 4,
+    "xref": 23,
+    "width": 1672,
+    "height": 941,
+    "bytes": 506362,
+    "sha256_original": "7437a0e7835fc1e4e1d0ded4f85fbd4756dd29ed685c08f2d418a80e82b1cff4"
+  },
+  "khaldrad": {
+    "source": "En blanco 4.pdf",
+    "page": 4,
+    "xref": 24,
+    "width": 1671,
+    "height": 941,
+    "bytes": 428464,
+    "sha256_original": "254fe880e074fc10b56b4f8fd56848066729e4085481487fa0f9879e839a5c90"
+  },
+  "strydein": {
+    "source": "En blanco 4.pdf",
+    "page": 5,
+    "xref": 28,
+    "width": 1670,
+    "height": 941,
+    "bytes": 432538,
+    "sha256_original": "17e0016a2b0a0279025e1756b03d7340e10176e77baf414e4c6f7e48f8354abb"
+  },
+  "ulvenmoor": {
+    "source": "En blanco 4.pdf",
+    "page": 5,
+    "xref": 29,
+    "width": 1670,
+    "height": 942,
+    "bytes": 418326,
+    "sha256_original": "b74248df9eaaa9612cfb0016e4ce866cbfec242673d1c5c43e20c55858dfcc74"
+  },
+  "regnithar": {
+    "source": "En blanco 4.pdf",
+    "page": 6,
+    "xref": 33,
+    "width": 1671,
+    "height": 941,
+    "bytes": 362032,
+    "sha256_original": "515964e244ac5d5c3d9a60b6898df15e448302ed1ab92a5c39db6f2e267259e3"
+  },
+  "eryndale": {
+    "source": "En blanco 4.pdf",
+    "page": 6,
+    "xref": 34,
+    "width": 1670,
+    "height": 942,
+    "bytes": 469610,
+    "sha256_original": "8ea4b74611ff06602acec27495d775a378b2b3dac72f0d4442e66b6c9aeba4ca"
+  },
+  "mundrith": {
+    "source": "En blanco 4.pdf",
+    "page": 7,
+    "xref": 38,
+    "width": 1670,
+    "height": 942,
+    "bytes": 376440,
+    "sha256_original": "ea3c5028c668d46e80fde3444be35b5a6e86b5ff195bc898384a0e119a967a7a"
+  },
+  "volheim": {
+    "source": "En blanco 4.pdf",
+    "page": 7,
+    "xref": 39,
+    "width": 1671,
+    "height": 941,
+    "bytes": 377074,
+    "sha256_original": "f1869ce633733112f5c9e5e7c251eedfebe36937fc89977bd54c9d38f0c6a7db"
+  },
+  "balrovia": {
+    "source": "En blanco 4.pdf",
+    "page": 8,
+    "xref": 43,
+    "width": 1672,
+    "height": 941,
+    "bytes": 288782,
+    "sha256_original": "13f8a54fca8dec3fac0b8fee185c7addf107c0a5c730b0c273af78cabebeb7ba"
+  },
+  "bestiario": {
+    "source": "En blanco 4.pdf",
+    "page": 8,
+    "xref": 44,
+    "width": 1672,
+    "height": 941,
+    "bytes": 537696,
+    "sha256_original": "46c7da320ccb832370246f3e667e1f23fb77d79acc877480867682f5937f63ab"
+  },
+  "recursos": {
+    "source": "En blanco 4.pdf",
+    "page": 9,
+    "xref": 49,
+    "width": 1672,
+    "height": 941,
+    "bytes": 565660,
+    "sha256_original": "fce8265924d46f9ba9e57a3caa51942fe8ca04567e0a33aa5b351cfb025bdf09"
+  },
+  "mazmorras": {
+    "source": "En blanco 4.pdf",
+    "page": 9,
+    "xref": 50,
+    "width": 1674,
+    "height": 940,
+    "bytes": 297386,
+    "sha256_original": "316769ea5ae5f1725b6f9d39978c90ecfb4dd2cb03efca6d2cc8e4c1d5900870"
+  },
+  "consumibles": {
+    "source": "En blanco 4.pdf",
+    "page": 10,
+    "xref": 54,
+    "width": 1673,
+    "height": 940,
+    "bytes": 408408,
+    "sha256_original": "78718f8b85d9220759dfdd479201ca9da0a5ad13f64acf11aeb425513f9c8512"
+  },
+  "combate": {
+    "source": "En blanco 4.pdf",
+    "page": 10,
+    "xref": 55,
+    "width": 1677,
+    "height": 938,
+    "bytes": 380168,
+    "sha256_original": "18cb422fbba887667d5525cffb54c6a63dc786a99494cc241415d3b4174cefda"
+  },
+  "equipamiento": {
+    "source": "En blanco 4.pdf",
+    "page": 11,
+    "xref": 59,
+    "width": 1672,
+    "height": 941,
+    "bytes": 443748,
+    "sha256_original": "b120b5f75f5f9764067d80420447a34c56d13eebdfff89c09911d016e2d08471"
+  },
+  "calculadora": {
+    "source": "En blanco 4.pdf",
+    "page": 11,
+    "xref": 60,
+    "width": 1672,
+    "height": 940,
+    "bytes": 450534,
+    "sha256_original": "0a05d0712f997daa33acf046871c7db11f0b144fa399bcdb4cb75d88700f41e4"
+  }
+}
